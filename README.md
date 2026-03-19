@@ -3,6 +3,14 @@
 A minimal example Shiny app demonstrating how to fix common ARIA accessibility
 issues in [`shinydashboard`](https://rstudio.github.io/shinydashboard/) applications.
 
+> [!IMPORTANT]
+> This is not a comprehensive solution, and is the result of feeding the problem into
+> Posit Assistant in RStudio and seeing what it came up with. I only did brief testing
+> using VoiceOver on macOS, and a quick scan with Google Lighthouse.
+>
+> Fixes should ultimately be made in the shinydashboard package to produce accessible HTML,
+> but this provides an example of how to work around some of the current limitations.
+
 ## The problem
 
 `shinydashboard` generates tab UI (both `tabBox` panels and the sidebar menu)
