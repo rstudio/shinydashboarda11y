@@ -9,7 +9,8 @@ issues in [`shinydashboard`](https://rstudio.github.io/shinydashboard/) applicat
 > using VoiceOver on macOS, and a quick scan with Google Lighthouse.
 >
 > Fixes should ultimately be made in the shinydashboard package to produce accessible HTML,
-> but this provides an example of how to work around some of the current limitations.
+> but this provides an example of how to work around some of the current limitations. I
+> opened https://github.com/rstudio/shinydashboard/issues/417.
 
 ## The problem
 
